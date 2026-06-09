@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "com.example.packinglistapp-merged_res-31:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.packinglistapp-main-33:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.packinglistapp-merged_res-31:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.packinglistapp-main-33:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.packinglistapp-merged_res-31:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.packinglistapp-main-33:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.packinglistapp-merged_res-31:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.packinglistapp-main-33:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.packinglistapp-merged_res-31:/drawable_card_background.xml.flat",
+        "source": "com.example.packinglistapp-main-33:/drawable/card_background.xml"
+    },
+    {
+        "merged": "com.example.packinglistapp-merged_res-31:/layout_dialog_add_item.xml.flat",
+        "source": "com.example.packinglistapp-main-33:/layout/dialog_add_item.xml"
+    },
+    {
+        "merged": "com.example.packinglistapp-merged_res-31:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.packinglistapp-main-33:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.packinglistapp-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.example.packinglistapp-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.packinglistapp-merged_res-31:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.packinglistapp-main-33:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.packinglistapp-merged_res-31:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.packinglistapp-main-33:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.packinglistapp-merged_res-31:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.example.packinglistapp-main-33:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.packinglistapp-merged_res-31:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.example.packinglistapp-main-33:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.packinglistapp-merged_res-31:/layout_activity_second.xml.flat",
+        "source": "com.example.packinglistapp-main-33:/layout/activity_second.xml"
+    },
+    {
+        "merged": "com.example.packinglistapp-merged_res-31:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.packinglistapp-main-33:/mipmap-mdpi/ic_launcher.png"
+    }
+]
